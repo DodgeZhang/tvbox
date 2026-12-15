@@ -31,13 +31,6 @@
             "api": "csp_LocalFile"
         },
         {
-            "key": "预告",
-            "name": "新片 • 预告",
-            "type": 3,
-            "api": "csp_YGP",
-            "searchable": 0
-        },
-        {
             "key": "热播影视",
             "name": "热播 • APP",
             "type": 3,
@@ -48,15 +41,6 @@
             "ext": {
                 "url": "http://v.rbotv.cn"
             }
-        },
-        {
-            "key": "未来",
-            "name": "未来 • APP",
-            "type": 3,
-            "api": "csp_AppWL",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
         },
         {
             "key": "快映fox",
@@ -134,7 +118,7 @@
             "type": 3,
             "api": "csp_AppV7",
             "ext": {
-                "host": "http://app2.dsx.ac/ndsx.php",
+                "host": "http://appp.dsx.ac/ndsx.php",
                 "version": "4.0.6",
                 "version_number": "4006",
                 "pk_id": "com.qdsj.zxt.hzjc",
@@ -143,8 +127,7 @@
                 "apk_length": "59954699",
                 "platform": "",
                 "platform_version": "TP1A.220624.014",
-                "user_agent": "Dart/3.11 (dart:io)",
-                "private_key": "MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAO9omsi+ys7fmBH3w1d0DfvRAQlj0wLB1BI3Xsb9WSiu4lEc1Me+XubnzTxaQPCBbnuZURerRrO981n9GhsQkDcWmtW+X1mpCllOWt8bbnWwKPsHqemRFxncDWE/d0nA9yrZn6nLVy/J7DJ3cVJlIs9bNLArqEiR8KVrAf1PNSLXAgMBAAECgYBGPn3z2q8s5cP7uaOSHFYiBZ/1PlniXDa6JY7ked9YJX/35qqz9LJps6evRpf5OTDOiRyXAkUbZedqBu5K9KArSGVyxp/Vym4b0siEVeM8qq9Gbf74lHPH+L+X/NmXemydwZHR1lU9PiLJVMsh8o6aAazkB8ijZcsNMyYZUSH36QJBAPvHq511Uz45lx5BtVSZClcUnqPRFSmNnRdjATikDzFTObemnGJU3eL/7VIPWtjEj9LvGP/WyX6gyo1zKc8BRtUCQQDza9oFnSmMHPkvrll/zMxcy3FeOTW0hctBhdIMbBmjJJyhlfTmBOvxwm8I91F05ydkSZ1yLuLhAjLxbjqs2fD7AkB/KOHQvW+UTqu22ULGfiCNyFkyrSc9/EqphBQa0ijmJX1R9nCm7Ou/eLgYKK8eKW/l/WGn3IeZT4XdGJu185QdAkBthqmivQRktuSoP5qlllCdsCxiaPtxLoI2CTBpxnoCngab7g0zMiO3s/Sh5CYSo69lwHnHVrFe7M5fM2nTPHzhAkEAiJETUvYFwCVKNGTYMzUg7v3QblqYXB+IhzcU37sHZOn6a46V5eJDadavIvuEmoxJHWTybi+1ZkN7LeUUg4ylCw=="
+                "user_agent": "Dart/3.11 (dart:io)"
             }
         },
         {
@@ -192,7 +175,7 @@
                 "host": "",
                 "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
                 "version": "3.0.0.7",
-                "decrypt": "0"
+                "decrypt": "1"
             }
         },
         {
@@ -252,7 +235,7 @@
                 "host": "",
                 "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
                 "version": "1.0.0.3",
-                "decrypt": "0"
+                "decrypt": "1"
             }
         },
         {
@@ -283,19 +266,6 @@
                 "dataIv": "oW5UxZ5kWVr1DI69",
                 "init": "initV122",
                 "ua": "okhttp/3.10.0"
-            }
-        },
-        {
-            "key": "王子",
-            "name": "王子 • APP",
-            "type": 3,
-            "api": "csp_AppGet",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": {
-                "url": "https://app.95112475.xyz",
-                "dataKey": "5a9w6x58dsq6z3a6",
-                "dataIv": "5a9w6x58dsq6z3a6"
             }
         },
         {
@@ -477,24 +447,6 @@
             "timeout": 60
         },
         {
-            "key": "八零",
-            "name": "八零 • 4K",
-            "type": 3,
-            "api": "csp_PanWebShare",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 1,
-            "ext": {
-                "site":[
-                    "https://woog.nxog.eu.org",
-                    "https://ogkk.nxog.eu.org",
-                    "https://woog.430520.xyz"
-                ]
-            },
-            "timeout": 60
-        },
-        {
             "key": "虎斑",
             "name": "虎斑 • 4K",
             "type": 3,
@@ -545,13 +497,46 @@
             "timeout": 60
         },
         {
+            "key": "七味",
+            "name": "七味 • 4K",
+            "type": 3,
+            "api": "csp_Qiwei",
+            "searchable": 1,
+            "quickSearch": 0,
+            "ext": {
+                "site":[
+                    "https://www.75avi.com",
+                    "https://www.75mkv.com",
+                    "https://www.75dvd.com",
+                    "https://www.75film.com",
+                    "https://www.75dyw.com"
+                ]
+            },
+            "timeout": 60
+        },
+        {
+            "key": "立播",
+            "name": "立播 • 4K",
+            "type": 3,
+            "api": "csp_Libvio",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site":[
+                    "https://libvio.host",
+                    "https://www.libvio.to",
+                    "https://libviobd.com"
+                ]
+            },
+            "timeout": 60
+        },
+        {
             "key": "搬运",
             "name": "搬运 • 4K",
             "type": 3,
             "api": "csp_BanYunDao",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "timeout": 60
         },
         {
@@ -561,25 +546,9 @@
             "api": "csp_4KZhinan",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "ext": {
                 "site":[
-                    "https://4kzn.cc"
-                ]
-            },
-            "timeout": 60
-        },
-        {
-            "key": "小丑",
-            "name": "小丑 • 4K",
-            "type": 3,
-            "api": "csp_4KZhinan",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "site":[
-                    "https://4kxc.com"
+                    "https://4kzn.com"
                 ]
             },
             "timeout": 60
@@ -591,11 +560,28 @@
             "api": "csp_HDmoli",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "ext": {
                 "site":[
                     "https://www.hdmoli.me",
                     "https://www.hdmoli.org"
+                ]
+            },
+            "timeout": 60
+        },
+        {
+            "key": "泡沫",
+            "name": "泡沫 • 4K",
+            "type": 3,
+            "api": "csp_Pomo",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site":[
+                    "https://pomo.mom",
+                    "https://pomo4k.mom",
+                    "https://www.omo1.cc",
+                    "https://www.omo2.cc",
+                    "https://www.omo3.cc"
                 ]
             },
             "timeout": 60
@@ -607,7 +593,6 @@
             "api": "csp_AiPan",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "timeout": 60
         },
         {
@@ -617,7 +602,6 @@
             "api": "csp_Yidong4K",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "timeout": 60
         },
         {
@@ -742,7 +726,20 @@
             "key": "瓜子影视",
             "name": "瓜子 • 影视",
             "type": 3,
-            "api": "csp_Gz360"
+            "api": "csp_Gz360",
+            "ext": {
+                "site":[
+                    "https://sdapi.wjwyms.com",
+                    "https://apinew.uozvr.com",
+                    "https://api.w32z7vtd.com",
+                    "https://apinew.qksov.com",
+                    "https://apinew.qwepe.com",
+                    "https://gzapi.45366fut.com",
+                    "https://gzapi.n55zw7th.com",
+                    "https://gzapi.tt9butrf.com",
+                    "https://gzapi.unggfd5u.com"
+                ]
+            }
         },
         {
             "key": "厂长影视",
@@ -760,13 +757,6 @@
             "type": 3,
             "api": "csp_Jpys",
             "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-        },
-        {
-            "key": "骚火影视",
-            "name": "骚火 • 影视",
-            "type": 3,
-            "api": "csp_SaoHuo",
-            "ext": "https://shdy5.us"
         },
         {
             "key": "爱看机器人",
@@ -856,7 +846,6 @@
             "type": 3,
             "ext": {
                 "site":[
-                    "https://www.whhyn.com",
                     "https://www.zxfmj.com"
                 ]
             }
@@ -1193,19 +1182,6 @@
             "changeable": 0,
             "style": {
                 "type": "list"
-            }
-        },
-        {
-            "key": "童趣",
-            "name": "童趣 • 儿童",
-            "type": 3,
-            "api": "csp_TongQu",
-            "searchable": 1,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.618
             }
         },
         {

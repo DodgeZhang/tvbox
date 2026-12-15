@@ -1,5 +1,5 @@
 {
-    "spider": "./jar/1.png;md5;f33fe0621341289e1491f2ae55b4423b",
+    "spider": "./jar/1.png;md5;0b3724abbc756b8911bf54d285818b65",
     "logo": "./img/8.gif",
     "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
@@ -94,42 +94,23 @@
             "ext": "moWobg"
         },
         {
-            "name": "🚀┃韩剧┃秒播",
-            "key": "Hxq",
+            "name": "🍿┃橘汁┃4 K",
+            "key": "AppPtbJuzhi",
             "type": 3,
-            "api": "csp_HxqAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1
-        },
-        {
-            "name": "🚀┃瓜子┃秒播",
-            "key": "Guazi",
-            "type": 3,
-            "api": "csp_GuaziAmns",
+            "api": "csp_AppPtbAmns",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
-            "ext": "Guazi"
+            "ext": "Juzhi"
         },
         {
-            "name": "🚀┃金牌┃秒播",
-            "key": "JinPai",
+            "name": "🍿┃梦栖┃4 K",
+            "key": "AppMq",
             "type": 3,
-            "api": "csp_JinPaiAmns",
+            "api": "csp_AppMqAmns",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1
-        },
-        {
-            "name": "🚀┃秋天┃秒播",
-            "key": "NewGrV2",
-            "type": 3,
-            "api": "csp_NewGrV2Amns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "NewGrV2"
         },
         {
             "name": "📦┃师兄┃APP",
@@ -348,6 +329,44 @@
             "changeable": 1
         },
         {
+            "name": "🚀┃韩剧┃秒播",
+            "key": "Hxq",
+            "type": 3,
+            "api": "csp_HxqAmns",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1
+        },
+        {
+            "name": "🚀┃瓜子┃秒播",
+            "key": "Guazi",
+            "type": 3,
+            "api": "csp_GuaziAmns",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": "Guazi"
+        },
+        {
+            "name": "🚀┃金牌┃秒播",
+            "key": "JinPai",
+            "type": 3,
+            "api": "csp_JinPaiAmns",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1
+        },
+        {
+            "name": "🚀┃冬天┃秒播",
+            "key": "NewGrV2",
+            "type": 3,
+            "api": "csp_NewGrV2Amns",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": "NewGrV2"
+        },
+        {
             "name": "🐱┃嗷嗚┃动漫",
             "key": "DMlmm",
             "type": 3,
@@ -493,14 +512,14 @@
             "genre": "shortdrama"
         },
         {
-            "name": "🔆┃橘汁┃快速",
-            "key": "Juzhi",
+            "name": "🔆┃雪梨┃快速",
+            "key": "AppPtbXpguo",
             "type": 3,
-            "api": "csp_JuzhiAmns",
+            "api": "csp_AppPtbAmns",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
-            "ext": "Juzhi"
+            "ext": "Xpguo"
         },
         {
             "name": "🔆┃热播┃快速",
@@ -639,6 +658,15 @@
             "api": "csp_KafLiveAmns",
             "searchable": 0,
             "quickSearch": 0,
+            "changeable": 1
+        },
+        {
+            "name": "🎉┃影视┃哔哩",
+            "key": "BiliYs",
+            "type": 3,
+            "api": "csp_BiliYsAmns",
+            "searchable": 1,
+            "quickSearch": 1,
             "changeable": 1
         },
         {
